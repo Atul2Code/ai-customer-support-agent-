@@ -1,0 +1,36 @@
+# Environment & secrets
+.env
+backend/.env
+frontend/.env
+*.local
+
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/tsconfig.tsbuildinfo
+
+# Archives
+*.zip
+
+# Local databases, uploads & vector storage
+*.db
+*.sqlite
+*.sqlite3
+backend/chroma_db/
+backend/uploads/
+!backend/chroma_db/.gitkeep
+!backend/uploads/.gitkeep
+
+# OS & IDE
+.DS_Store
+.vscode/
+.idea/
